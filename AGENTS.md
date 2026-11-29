@@ -1,18 +1,20 @@
 # AGENTS.md — Omabook workspace
 
 This workspace is the main place to develop Omabook and its plugins. Work here, not in
-a separate clone of `omabook`, `omabook-storyteller` or `omabook-notebooks`.
+a separate clone of `omabook`, `omabook-storyteller`,
+`omabook-notebooks` or `omabook-barbarian-units`.
 
 | Path | Repository | Board alias |
 |---|---|---|
 | `omabook/` | [jellespijker/omabook](https://github.com/jellespijker/omabook), the app | `omabook` |
 | `omabook-storyteller/` | [jellespijker/omabook-storyteller](https://github.com/jellespijker/omabook-storyteller), the Storyteller plugin | `storyteller` |
 | `omabook-notebooks/` | [jellespijker/omabook-notebooks](https://github.com/jellespijker/omabook-notebooks), the notebook plugin | `notebooks` |
+| `omabook-barbarian-units/` | [jellespijker/omabook-barbarian-units](https://github.com/jellespijker/omabook-barbarian-units), the unit converter plugin | `barbarian` |
 | `omabook-packaging/` | symlink to `../omabook-packaging`: the PKGBUILD recipes, a local git repo of its own; not on the board | — |
 
 Each repository keeps its own history, issues and milestones. This repository holds only the
 shared board configuration (`.herdr-kanban.toml`) and these notes. `herdr-kanban sync-repos`
-clones the two repositories here.
+clones the repositories here.
 
 ## Start of a session
 

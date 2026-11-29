@@ -62,3 +62,10 @@ repo = "omabook-notebooks"
 path = "omabook-notebooks"
 # The notebook plugin's own tests, once it has code; needs omabook on PATH.
 check_command = "test ! -f tests/run.py || python3 tests/run.py"
+
+[repos.barbarian]
+owner = "jellespijker"
+repo = "omabook-barbarian-units"
+path = "omabook-barbarian-units"
+# The unit converter's own tests, once it has code; needs omabook on PATH.
+check_command = "test ! -f tests/run.py || python3 tests/run.py"

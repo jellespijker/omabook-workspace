@@ -2,16 +2,17 @@
 
 The main workspace for developing Omabook and its plugins, and the planning workspace for [Omabook](https://github.com/jellespijker/omabook),
 the ebook library and reader for Omarchy, and its
-[Storyteller plugin](https://github.com/jellespijker/omabook-storyteller) and the
-[notebook plugin](https://github.com/jellespijker/omabook-notebooks).
-It holds the shared Kanban board configuration (`.herdr-kanban.toml`) for all three
-repositories; the code lives in each repository.
+[Storyteller plugin](https://github.com/jellespijker/omabook-storyteller), the
+[notebook plugin](https://github.com/jellespijker/omabook-notebooks) and the
+[barbarian unit converter](https://github.com/jellespijker/omabook-barbarian-units).
+It holds the shared Kanban board configuration (`.herdr-kanban.toml`) for all
+the repositories; the code lives in each repository.
 
 ## Set up
 
 ```bash
 gh repo clone jellespijker/omabook-workspace && cd omabook-workspace
-herdr-kanban sync-repos     # clones omabook, omabook-storyteller and omabook-notebooks here
+herdr-kanban sync-repos     # clones omabook and its plugins here
 herdr-kanban board          # the board: Triage, Ready, In Progress, Review, Done
 ```
 
