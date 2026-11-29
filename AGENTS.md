@@ -1,8 +1,7 @@
 # AGENTS.md — Omabook workspace
 
 This workspace is the main place to develop Omabook and its plugins. Work here, not in
-a separate clone of `omabook`, `omabook-storyteller`,
-`omabook-notebooks` or `omabook-barbarian-units`.
+a separate clone of any repository below.
 
 | Path | Repository | Board alias |
 |---|---|---|
@@ -10,6 +9,8 @@ a separate clone of `omabook`, `omabook-storyteller`,
 | `omabook-storyteller/` | [jellespijker/omabook-storyteller](https://github.com/jellespijker/omabook-storyteller), the Storyteller plugin | `storyteller` |
 | `omabook-notebooks/` | [jellespijker/omabook-notebooks](https://github.com/jellespijker/omabook-notebooks), the notebook plugin | `notebooks` |
 | `omabook-barbarian-units/` | [jellespijker/omabook-barbarian-units](https://github.com/jellespijker/omabook-barbarian-units), the unit converter plugin | `barbarian` |
+| `omabook-webhooks/` | [jellespijker/omabook-webhooks](https://github.com/jellespijker/omabook-webhooks), the webhook plugin | `webhooks` |
+| `omabook-homeassistant/` | [jellespijker/omabook-homeassistant](https://github.com/jellespijker/omabook-homeassistant), the Home Assistant integration | `homeassistant` |
 | `omabook-packaging/` | symlink to `../omabook-packaging`: the PKGBUILD recipes, a local git repo of its own; not on the board | — |
 
 Each repository keeps its own history, issues and milestones. This repository holds only the
@@ -48,7 +49,7 @@ body: `Turn whole pages, or scroll on through the chapters (#26)`. Write `#12` i
 that owns the issue, so GitHub links it, and `jellespijker/omabook#12` from any other repository.
 If there is no issue for the work, deposit one (`herdr-kanban deposit`) before you commit.
 
-## Rules that span both repositories
+## Rules that span repositories
 
 - Storyteller needs the Omabook version named in its milestone; when a Storyteller change needs
   a new Omabook feature, open the Omabook ticket first and link them.

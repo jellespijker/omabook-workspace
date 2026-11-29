@@ -69,3 +69,17 @@ repo = "omabook-barbarian-units"
 path = "omabook-barbarian-units"
 # The unit converter's own tests, once it has code; needs omabook on PATH.
 check_command = "test ! -f tests/run.py || python3 tests/run.py"
+
+[repos.webhooks]
+owner = "jellespijker"
+repo = "omabook-webhooks"
+path = "omabook-webhooks"
+# The webhook plugin's own tests; the checks fail until the repository has them.
+check_command = "python3 tests/run.py"
+
+[repos.homeassistant]
+owner = "jellespijker"
+repo = "omabook-homeassistant"
+path = "omabook-homeassistant"
+# The Home Assistant integration's own tests; the checks fail until the repository has them.
+check_command = "python3 tests/run.py"
