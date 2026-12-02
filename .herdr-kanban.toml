@@ -83,3 +83,10 @@ repo = "omabook-homeassistant"
 path = "omabook-homeassistant"
 # The Home Assistant integration's own tests; the checks fail until the repository has them.
 check_command = "python3 tests/run.py"
+
+[repos.kit]
+owner = "jellespijker"
+repo = "omakit"
+path = "omakit"
+# The kit's own tests, once it has them (kit#1).
+check_command = "test ! -x bin/test || bin/test"
