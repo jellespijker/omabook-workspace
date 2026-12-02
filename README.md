@@ -7,7 +7,7 @@ the ebook library and reader for Omarchy, and its
 [barbarian unit converter](https://github.com/jellespijker/omabook-barbarian-units), the
 [webhook plugin](https://github.com/jellespijker/omabook-webhooks), the
 [Home Assistant integration](https://github.com/jellespijker/omabook-homeassistant) and
-[omakit](https://github.com/jellespijker/omakit), the parts Omabook shares with another app.
+[shelfkit](https://github.com/jellespijker/shelfkit), the parts Omabook shares with another app.
 It holds the shared Kanban board configuration (`.herdr-kanban.toml`) for all
 the repositories; the code lives in each repository.
 

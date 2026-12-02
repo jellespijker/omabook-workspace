@@ -86,7 +86,7 @@ check_command = "python3 tests/run.py"
 
 [repos.kit]
 owner = "jellespijker"
-repo = "omakit"
-path = "omakit"
+repo = "shelfkit"
+path = "shelfkit"
 # The kit's own tests, once it has them (kit#1).
 check_command = "test ! -x bin/test || bin/test"
