@@ -8,6 +8,7 @@ the ebook library and reader for Omarchy, and its
 [webhook plugin](https://github.com/jellespijker/omabook-webhooks), the
 [Home Assistant integration](https://github.com/jellespijker/omabook-homeassistant) and
 [shelfkit](https://github.com/jellespijker/shelfkit), the parts Omabook shares with another app.
+[Omaspin](https://github.com/jellespijker/omaspin), that other app, is on the same board (alias `spin`).
 It holds the shared Kanban board configuration (`.herdr-kanban.toml`) for all
 the repositories; the code lives in each repository.
 

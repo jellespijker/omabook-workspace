@@ -12,6 +12,7 @@ a separate clone of any repository below.
 | `omabook-webhooks/` | [jellespijker/omabook-webhooks](https://github.com/jellespijker/omabook-webhooks), the webhook plugin | `webhooks` |
 | `omabook-homeassistant/` | [jellespijker/omabook-homeassistant](https://github.com/jellespijker/omabook-homeassistant), the Home Assistant integration | `homeassistant` |
 | `shelfkit/` | [jellespijker/shelfkit](https://github.com/jellespijker/shelfkit), the parts Omabook shares with another app; Omabook will pin it as a submodule | `kit` |
+| `omaspin/` | [jellespijker/omaspin](https://github.com/jellespijker/omaspin), the DJ mixer that shares shelfkit with Omabook; its branch is `master` | `spin` |
 | `omabook-packaging/` | symlink to `../omabook-packaging`: the PKGBUILD recipes, a local git repo of its own; not on the board | — |
 
 Each repository keeps its own history, issues and milestones. This repository holds only the
@@ -36,7 +37,8 @@ fixing them off the ticket. A ticket lands on `main` only after its repository's
 
 - Every ticket needs one `type:*` (`feature`, `bug`, `doc`, `chore`, `spike`) and at least one
   `domain:*` (`library`, `reader`, `metadata`, `sync-share`, `ai-mcp`, `plugins`,
-  `packaging-release`, `telemetry`, `accessibility`, `dx`), plus a `Priority` (`P0`–`P3`) on the
+  `packaging-release`, `telemetry`, `accessibility`, `dx`; for omaspin also `decks`, `engine`,
+  `analysis`), plus a `Priority` (`P0`–`P3`) on the
   project, before it is Ready.
 - The facets are defined in `.herdr-kanban.toml`; `herdr-kanban sync-labels --cwd <repo>`
   provisions them in a repository. Do not invent labels.

@@ -26,11 +26,11 @@ done = "Done"
 
 [taxonomy.facets.domain]
 prefix = "domain:"
-values = ["library", "reader", "metadata", "sync-share", "ai-mcp", "plugins", "packaging-release", "telemetry", "accessibility", "dx"]
+values = ["library", "reader", "metadata", "sync-share", "ai-mcp", "plugins", "packaging-release", "telemetry", "accessibility", "dx", "decks", "engine", "analysis"]
 required_for_ready = true
 multiple = true
 color = "1d76db"
-description = "Area of Omabook (library, reader, metadata, sync, AI, plugins, release, telemetry, a11y, dx)"
+description = "Area of Omabook or omaspin (library, reader, metadata, sync, AI, plugins, release, telemetry, a11y, dx; decks, engine, analysis)"
 
 [taxonomy.facets.type]
 prefix = "type:"
@@ -90,3 +90,12 @@ repo = "shelfkit"
 path = "shelfkit"
 # The kit's own tests, once it has them (kit#1).
 check_command = "test ! -x bin/test || bin/test"
+
+[repos.spin]
+owner = "jellespijker"
+repo = "omaspin"
+path = "omaspin"
+# Omaspin's branch is master, not the board's main.
+target_branch = "master"
+# Builds, then every test offscreen; one build at a time on a low-memory machine (omaspin's CLAUDE.md).
+check_command = "bin/test"
