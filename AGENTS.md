@@ -13,7 +13,6 @@ a separate clone of any repository below.
 | `omabook-homeassistant/` | [jellespijker/omabook-homeassistant](https://github.com/jellespijker/omabook-homeassistant), the Home Assistant integration | `homeassistant` |
 | `shelfkit/` | [jellespijker/shelfkit](https://github.com/jellespijker/shelfkit), the parts Omabook shares with another app; Omabook will pin it as a submodule | `kit` |
 | `omaspin/` | [jellespijker/omaspin](https://github.com/jellespijker/omaspin), the DJ mixer that shares shelfkit with Omabook; its branch is `master` | `spin` |
-| `omabook-packaging/` | symlink to `../omabook-packaging`: the PKGBUILD recipes, a local git repo of its own; not on the board | — |
 
 Each repository keeps its own history, issues and milestones. This repository holds only the
 shared board configuration (`.herdr-kanban.toml`) and these notes. `herdr-kanban sync-repos`
