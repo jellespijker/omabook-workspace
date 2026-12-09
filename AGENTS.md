@@ -9,6 +9,7 @@ a separate clone of any repository below.
 | `omabook-storyteller/` | [jellespijker/omabook-storyteller](https://github.com/jellespijker/omabook-storyteller), the Storyteller plugin | `storyteller` |
 | `omabook-notebooks/` | [jellespijker/omabook-notebooks](https://github.com/jellespijker/omabook-notebooks), the notebook plugin | `notebooks` |
 | `omabook-barbarian-units/` | [jellespijker/omabook-barbarian-units](https://github.com/jellespijker/omabook-barbarian-units), the unit converter plugin | `barbarian` |
+| `omabook-dedrm/` | [jellespijker/omabook-dedrm](https://github.com/jellespijker/omabook-dedrm) (private), the DRM removal plugin | `dedrm` |
 | `omabook-webhooks/` | [jellespijker/omabook-webhooks](https://github.com/jellespijker/omabook-webhooks), the webhook plugin | `webhooks` |
 | `omabook-homeassistant/` | [jellespijker/omabook-homeassistant](https://github.com/jellespijker/omabook-homeassistant), the Home Assistant integration | `homeassistant` |
 | `shelfkit/` | [jellespijker/shelfkit](https://github.com/jellespijker/shelfkit), the parts Omabook shares with another app; Omabook will pin it as a submodule | `kit` |

@@ -63,6 +63,13 @@ path = "omabook-notebooks"
 # The notebook plugin's own tests, once it has code; needs omabook on PATH.
 check_command = "test ! -f tests/run.py || python3 tests/run.py"
 
+[repos.dedrm]
+owner = "jellespijker"
+repo = "omabook-dedrm"
+path = "omabook-dedrm"
+# bin/dedrm on books the tests lock with made-up keys; needs pycryptodomex, lxml and qpdf.
+check_command = "python3 -m unittest discover -s tests"
+
 [repos.barbarian]
 owner = "jellespijker"
 repo = "omabook-barbarian-units"
