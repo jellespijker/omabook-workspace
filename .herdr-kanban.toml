@@ -56,6 +56,13 @@ path = "omabook-storyteller"
 # The story pipeline and skills with the stand-in model; needs omabook on PATH.
 check_command = "python3 tests/run.py && python3 tests/evals.py"
 
+[repos.coppermind]
+owner = "jellespijker"
+repo = "omabook-coppermind"
+path = "omabook-coppermind"
+# The plugin's tests with a stand-in Coppermind; needs omabook on PATH.
+check_command = "python3 tests/run.py"
+
 [repos.notebooks]
 owner = "jellespijker"
 repo = "omabook-notebooks"
